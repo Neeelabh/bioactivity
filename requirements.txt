@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+ChemBl
+pypadel
+rdkit
+scikit-learn
+lazypredict
+bash
+fastapi
+joblib
+uvicorn
